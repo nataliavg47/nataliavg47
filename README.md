@@ -44,4 +44,4 @@ A student in Business Analytics and Quantitative Techniques for Economics & Mana
 ## How I approach projects
 I explain how I measure results, check my data before analyzing it and keep raw data separate from processed outputs. I aim to make my work organized, understandable, and reproducbile so others can review and rerun it.
 
-I keep a positive perspective and I am open to learning and improving.
+I remain positive and open to learning and improving.
