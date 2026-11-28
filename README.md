@@ -21,7 +21,7 @@ A student in Business Analytics and Quantitative Techniques for Economics & Mana
 ## What I’m working on
 
 - **Firm Performance, Technology Adoption & Business Constraints in China**
-  - Project: [link to repository]
+  - Project: https://github.com/nataliavg47/china-firm-performance-analysis
   - An analysis of World Bank Enterprise Survey data
   - Area of focus: firm growth & performance, private-sector development and technology use
 
