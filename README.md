@@ -26,12 +26,15 @@ A student in Business Analytics and Quantitative Techniques for Economics & Mana
   - Area of focus: firm growth & performance, private-sector development and technology use
 
 ## Skills and methods used
-- Business & strategic analysis
-- Data analysis & reporting
-- Programming & data: Python, SQL, Excel
-- Business intelligence: Power BI, dynamic dashboards, automated reporting
-- Data modeling: Kimball, dimensional modeling
-- Stakeholder support: Translating analysis into clear business insights for stakeholders
+- Business & strategic analysis: Defining decision-focused questions, project scope, and actionable follow-up opportunities
+- Survey data analysis: Working with firm-level survey data, sampling weights, missing responses
+- Data cleaning & quality assurance
+- Programming & data tools: Python for reproducible analysis; SQL for schemas, views, and repeatable aggregations; Excel for metadata review
+- Statistical analysis
+- Data modeling: Kimball-style dimensional modeling
+- Business intelligence: Power BI report design, clear KPI definitions, accessible visuals, and dynamic filtering
+- Reproducible analytics: Configurable pipeline scripts, automated checks, tests, documentation, and rerunnable outputs
+- Interpretation and stakeholder communication: Turning findings, uncertainty, and limitations into concise business insights and recommendations
 
 ## Aspiring skills
   - Automated operational monitoring & communication: Daily and weekly metric monitoring, anomaly flagging, stakeholder reporting, and decision-support insights
